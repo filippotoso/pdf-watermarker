@@ -64,7 +64,7 @@ interface Watermarker
      * Return the PDF content as a string.
      *
      * @param $file
-     * @return void
+     * @return string
      */
     public function string($fileName);
 }
