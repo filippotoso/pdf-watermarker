@@ -268,7 +268,7 @@ class PdfWatermarker implements Watermarker
 
     /**
      * @param string $fileName
-     * @return void
+     * @return string
      */
     public function string($fileName = 'document.pdf')
     {
